@@ -1,6 +1,6 @@
 # STATUS — jarrenchang
 
-**Last updated:** 2026-11-11
+**Last updated:** 2026-12-23
 
 ## One-line description
 Jarren Chang's personal site — a placeholder front page plus a beginner's guide (`/howto`) so he can run the site himself.
@@ -22,6 +22,7 @@ Jarren Chang's personal site — a placeholder front page plus a beginner's guid
 - https://jarrenchang.com/howto/
 
 ## Shipped (last 60 days)
+- 2026-12-23: Google Analytics 4 (G-Q3CV2N0VMF) on both pages, with a one-line note at the bottom of each page saying the site uses it. Google signals is on.
 - Nothing in the window. Last commit: 2026-07-31 (all 6 commits are from that day).
 
 ## In progress
@@ -36,5 +37,6 @@ Jarren Chang's personal site — a placeholder front page plus a beginner's guid
 - Content is up to Jarren; the front page lists ideas, not a plan.
 
 ## Decisions changed recently
+- 2026-12-23: The site now counts visits with Google Analytics 4. Why: Uncle Jimmy wanted analytics across all the family sites. Every page says so in a note at the bottom.
 - 2026-07-31: switched to UW colours and modern type, alongside adding the operator's manual.
 - No changes since.
